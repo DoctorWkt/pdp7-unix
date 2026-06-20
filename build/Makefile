@@ -6,9 +6,9 @@ include os.mk
 AS=../tools/as7
 ASARGS=--format=ptr
 MKFS=../tools/mkfs7
-A7OUT=../tools/a7out 
+A7OUT=../tools/a7out
 FSCK=../tools/fsck7
-CCARGS=-Wno-multichar -Wno-implicit
+CCARGS=-Wno-multichar -Wno-implicit -std=c89
 PDP7?=pdp7
 
 # source dirs
@@ -102,7 +102,7 @@ clean:
 	rm -f boot.rim image.fs a.lst n.out a.out
 	rm -f cas cas.in cas.out chrtbl.out
 	rm -f alt/image.fs alt/a.out alt/a.lst
-	rm -rf $(BINDIR) $(TESTDIR) 
+	rm -rf $(BINDIR) $(TESTDIR)
 	rm -rf $(BINARIES)
 
 dirs:
@@ -342,9 +342,9 @@ $(BINDIR)/altls: $(ALTSRC)/wktls.s
 
 tests:
 	mkdir -p $(TESTDIR)
-	$(AS) $(ASARGS) -o $(TESTDIR)/decimal_out  $(TESTSRC)/decimal_out.s	
-	$(AS) $(ASARGS) -o $(TESTDIR)/fork_test    $(TESTSRC)/fork_test.s	
-	$(AS) $(ASARGS) -o $(TESTDIR)/octal_test   $(TESTSRC)/octal_test.s	
+	$(AS) $(ASARGS) -o $(TESTDIR)/decimal_out  $(TESTSRC)/decimal_out.s
+	$(AS) $(ASARGS) -o $(TESTDIR)/fork_test    $(TESTSRC)/fork_test.s
+	$(AS) $(ASARGS) -o $(TESTDIR)/octal_test   $(TESTSRC)/octal_test.s
 	$(AS) $(ASARGS) -o $(TESTDIR)/testmul      $(TESTSRC)/testmul.s
 	$(AS) $(ASARGS) -o $(TESTDIR)/write_test   $(TESTSRC)/write_test.s
 
@@ -354,5 +354,3 @@ runtests: tests
 	$(A7OUT) $(TESTDIR)/octal_test
 #	$(A7OUT) $(TESTDIR)/testmul
 #	$(A7OUT) $(TESTDIR)/write_test
-
-
