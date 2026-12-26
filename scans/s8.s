@@ -1,5 +1,4 @@
 "** 01-s1.pdf page 48
-
 " s8
 
 " manifests
@@ -107,7 +106,7 @@ dsploc: .=.+1
 dsplno: .=.+1
 dspbuf:
    0065057;0147740;0160000
-   . = . + 30
+   . = .+30
 coldentry:
    dzm 0100 " not re-entrant
    caf
@@ -211,4 +210,3 @@ fnode:
    f.flags: .=.+1
    f.badd: .=.+1
    f.i: 0
-

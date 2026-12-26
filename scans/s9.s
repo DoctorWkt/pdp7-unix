@@ -61,7 +61,6 @@
    sna
    jmp 3f
    dac xx
-
 "** 01-s1.pdf page 54
 2:
    jms getw
@@ -81,7 +80,7 @@
    jms iwrite; 4096; ..
    jms iput
    cla
-   jms dskio; 07000	"** writing on listing
+   jms dskio; 07000	"** written: jms copy; sysdata; dskbuf; 64
    jmp 1b
 
 getw: 0
@@ -112,4 +111,4 @@ getc: 0
    ion
    jmp getc i
 xx: 0
-sum:  0
+sum: 0

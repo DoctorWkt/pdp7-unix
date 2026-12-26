@@ -62,7 +62,6 @@ fget: 0
    cll; mul; 3
    lacq
 "** 01-s1.pdf page 29
-
    tad ofilesp
    dac 9f+t
    dac .+2
@@ -125,7 +124,6 @@ sleep: 0
 t = t+1
 
 "** 01-s1.pdf page 30
-
 dslot: 0
    dzm di
    skp
@@ -187,9 +185,7 @@ dspput: 0
    dac dsploc i
    isz dsploc
    jmp i dspput
-
 "** 01-s1.pdf page 31
-
 1:
    jms dspinit
    jmp dspput i
@@ -235,8 +231,8 @@ movdsp: 0
    jmp movdsp i
 
 arg: 0
-   lac u.rq+8 i
-   isz u.rq+8
+   lac u.rg+8 i
+   isz u.rg+8
    jmp arg i
 
 argname: 0
@@ -251,7 +247,6 @@ argname: 0
 seektell: 0
    jms arg
    dac u.base
-
 "** 01-s1.pdf page 32
    jms arg
    dac u.limit
@@ -275,4 +270,3 @@ isown: 0
    skp
    jms error
    jmp isown i
-
