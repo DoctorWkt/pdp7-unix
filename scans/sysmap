@@ -1,4 +1,5 @@
 "** 01-s1.pdf page 57 -- system assembly map
+
 .	 004671 r
 .ac	 004102 r
 .chown	 000426 r
@@ -115,6 +116,7 @@ error	 001542	r
 exitrw	 001041 r
 f.badd	 005771	r
 f.flags	 005770 r
+f.i	005772 r
 fassign	 002340	r
 fallr	 002436	r
 fblksp	 004117 r
@@ -178,7 +180,7 @@ o14	 004142 r
 o15	 004143 r
 o155	 004157 r
 o2000	 004164 r
-o200001	 004262 r
+o200001	 004202 r
 o20001	 004172 r
 o20	 004145 r
 o212	 004161 r
@@ -230,7 +232,7 @@ s.nfblks 005554 r
 s.fblks	 005555 r
 seektell 002656 r
 searchu	 001047 r
-sfiles	 005551 r
+sfiles	 005531 r
 sleep	 002445 r
 srcdbs	 002046 r
 sum	 004670 r
