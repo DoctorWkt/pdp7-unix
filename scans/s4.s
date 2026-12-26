@@ -62,7 +62,6 @@ laci: 0
    jmp laci i
 
 "** 01-s1.pdf page 22
-
 betwen: 0
    lmq cmq
    lac betwen i
@@ -185,7 +184,7 @@ putq: 0
    dac .+13
    tad o140000
    dac .+1
-   lac q1-1 ..
+   lac q1+1 ..
 "** 01-s1.pdf page 24
    sna
    jmp .+6
@@ -209,9 +208,9 @@ srcdbs: 0
    lac 9f+t+2	"** crossed out
    sad 9f+t+1	"** isz 8 written
    jmp srcdbs i
-   law 65	"** ??? crossed out
+   law 65	"** crossed out
    tad 9f+t+1	"** crossed out isz 8 written
-   isz 9f+t+1
+   dac 9f+t+1
    isz 9f+t
    jmp 1b
    isz srcdbs
@@ -235,7 +234,7 @@ collapse: 0
    sna
    jmp 0f+3
    dac 0f+2
-   jms copy; 0:..; ..; ..
+   jms copy; 0:..;..;..
    -65
    tad edskbsp
    dac 9f+t
@@ -248,7 +247,6 @@ collapse: 0
 
 dskrd: 0
    jms betwen; d2; d7999
-
 "** 01-s1.pdf page 25
       jms halt
    sad dskaddr
@@ -344,4 +342,3 @@ halt: 0
    jms copy; law; 4096; 4096
    hlt; jmp .-1
 t = t+1
-

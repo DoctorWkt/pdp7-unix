@@ -1,4 +1,5 @@
-" S1
+"** 01-s1.pdf page 2
+" s1
 
 .. = 0
 t = 0
@@ -26,12 +27,12 @@ orig:
    lacq
    dac u.mq
    lac 8
-   dac u.rq
+   dac u.rg
    lac 9
-   dac u.rq+1
-   jms copy; 10; u.rq+2; 6
+   dac u.rg+1
+   jms copy; 10; u.rg+2; 6
    lac 1b
-   dac u.rq+8
+   dac u.rg+8
    -1
    dac .savblk
    dac .insys
@@ -40,7 +41,7 @@ orig:
       jms swap
    ion
    -1
-   tad u.rq+8
+   tad u.rg+8
    jms laci
    jms betwen; o20001; swn
       jmp badcal
@@ -60,6 +61,7 @@ sysexit:
    sza
    jmp 1f
    jms copy; sysdata; dskbuf; 64
+"** 01-s1.pdf page 3
    cla
    jms dskio; 07000
 1:
@@ -67,15 +69,15 @@ sysexit:
    jms chkint
       skp
    jmp .save
-   jms copy; u.rq+2; 10; 6
-   lac u.rq+1
+   jms copy; u.rg+2; 10; 6
+   lac u.rg+1
    dac 9
-   lac u.rq
+   lac u.rg
    dac 8
    lac u.mq
    lmq
    lac u.ac
-   jmp u.rq+8 i
+   jmp u.rg+8 i
 
 swap: 0
    ion
@@ -89,7 +91,7 @@ swap: 0
    jmp 3f
 1:
    dac 9f+t
-   jms lookfor; 2 " in/notready
+   jms lookfor; 2 " in/not-ready
       jmp 1f
    jms lookfor; 1 " in/ready
       jmp 1f
@@ -192,4 +194,3 @@ chkint: 0
    ion
    isz chkint
    jmp chkint i
-

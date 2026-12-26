@@ -63,9 +63,7 @@ cnop:
 
    -1
    dac .dskb
-
 "** 01-s1.pdf page 42
-
    dsrs
    dac .dske
    dscs
@@ -127,9 +125,7 @@ dsprestart:
    sma
    xor o400000
    dac sfiles+1
-
 "** 01-s1.pdf page 43
-
    jms putcr
    jms ttyrestart
    jmp piret
@@ -191,9 +187,7 @@ ttyrestart: 0
 1: rsf
    jmp 1f
 
-
 "** 01-s1.pdf page 44
-
    lac npptchar
    sna
    jmp .+5
@@ -241,7 +235,7 @@ ttyrestart: 0
    pcf
    lac d5
    jms getchar
-   jmp .+3
+      jmp .+3
    psa
    jmp piret
    lac sfiles+4
@@ -255,9 +249,7 @@ ttyrestart: 0
    cpb
    lpb
    dac pbsflgs+1
-
 "** 01-s1.pdf page 45
-
    and o2000
    sna
    jmp piret
@@ -319,9 +311,7 @@ t = t+2
 putcr: 0
    lac o15
    dac nttychar
-
 "** 01-s1.pdf page 46
-
    cla
    jmp putcr i
 

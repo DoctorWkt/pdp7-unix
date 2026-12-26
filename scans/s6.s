@@ -61,9 +61,7 @@ namei: 0
    dzm di
 1:
    lac di
-
 "** 01-s1.pdf page 35
-
    jms dget
    lac d.i
    sna
@@ -125,9 +123,7 @@ iput: 0
    dac 9f+t+2
 1:
    lac 8 i
-
 "** 01-s1.pdf page 36
-
    sad 9 i
    skp
    jmp 2f
@@ -189,9 +185,7 @@ pget: 0
    lrss 6
    dac 9f+t
    lac i.flags
-
 "** 01-s1.pdf page 37
-
    and o200000
    sza
    jmp 2f
@@ -253,9 +247,7 @@ t = t+3
 iwrite: 0
    dac 9f+t
    lac iwrite
-
 "** 01-s1.pdf page 38
-
    dac iread
    lac cskp
    dac iwrite

@@ -101,13 +101,13 @@ cloop:
    jmp pass2
    sad o10
    jmp bksp
-" -------------- sad o11
-"                jmp tab	"tab:
-"                       	"isz eol
-"                       	"lac col
-"                       	"ell: >div; 5
-"                               "jmp tab
-"                       	"jmp ell
+"** -------------- sad o11
+"**                jmp tab	"tab:
+"**                       	"isz eol
+"**                       	"lac col
+"**                       	"ell: >div; 5
+"**                               "jmp tab
+"**                       	"jmp ell
    sad o15
    jmp cret
    sad o40
@@ -309,7 +309,7 @@ m2:
    <ab>;<or>;<te>;<d 012
 m2s = .-m2
 m3:
-   <us>;<ag>;<e;<;;040;<ap>;<r 040; <fi>;<le>;<s 012
+   <us>;<ag>;<e;<:;040;<ap>;<r 040; <fi>;<le>;<s 012
    <di>;<al>;040;<x;<5;<3;<8;<0 040; <on>;040;<th>;<e 040
    <da>;<ta>;<ph>;<on>;<e 012
 m3s = .-m3
@@ -331,7 +331,7 @@ noc: 0
 carrier: 0100000
 ilock: 040000
 totime: 300
-disflg: 0	" 2: both cases
+disflg: 0	"** 2: both cases
 
 casetab:
    2;2;2;2;2;2;2;2
@@ -341,9 +341,9 @@ casetab:
    2;1;2;2;2;0;0;2
    2;2;2;2;2;0;2;2
    2;2;2;2;2;2;2;2
-   2;2;2;2;2;2;2;1	" 0 - 100 case
-   0;0;0;0;0;0;0;0	" 1 - 200 case
-   0;0;0;0;0;0;0;0	" 2 - 300 case
+   2;2;2;2;2;2;2;1	"** 0 - 100 case
+   0;0;0;0;0;0;0;0	"** 1 - 200 case
+   0;0;0;0;0;0;0;0	"** 2 - 300 case
    0;0;0;0;0;0;0;0
    0;0;0;0;0;0;2;1
    2;1;1;1;1;1;1;1
@@ -355,15 +355,15 @@ gcard: 0
    lac gcard i
    isz gcard
    sna
-   jmp gcard i	"circled with 3f written in and to the right:
-   lrss 9	"3: lac noc
-   sad o45	"sna
-   jmp 1f	"jmp gcard i
-   jms putc	"sad d80
-   jmp gcard+1  "jmp gcard i
-1:            	"law 040
-   -1         	"jms putc
-   tad gcard i	"jmp 3b
+   jmp gcard i	"** circled with 3f written in and to the right:
+   lrss 9	"** 3: lac noc
+   sad o45	"** sna
+   jmp 1f	"** jmp gcard i
+   jms putc	"** sad d80
+   jmp gcard+1  "** jmp gcard i
+1:            	"** law 040
+   -1         	"** jms putc
+   tad gcard i	"** jmp 3b
    cma
    dac 2f
    isz gcard
@@ -441,6 +441,7 @@ connect: 0
    tad d1
    dac dpchar
 "** 05-1-4.pdf page 26
+
    dzm dpstat i
    las
    dac opch
@@ -465,14 +466,14 @@ message: 0
    dac stsch
 
 retry:
-   lac dpstat i	"* lac dpstat crossed through and dpstart written in
+   lac dpstat i	"** lac dpstat crossed through and dpstart written in
    and carrier
    sza
    jmp retry
    dprs
-   and ilock	"* arrow to note carrier drops + iloc
-   sna		"* carrier = 0
-   jmp hangup	"* ilock = 1
+   and ilock	"** arrow to note carrier drops + iloc
+   sna		"** carrier = 0
+   jmp hangup	"** ilock = 1
    lac d1
    dac dpwrite i
    sys time
@@ -502,6 +503,7 @@ retry:
    lac echoch
    jms transch
 "** 05-1-4.pdf page 27
+
 " if there is a buffer pointer
 " put out 160 words of data
    -1

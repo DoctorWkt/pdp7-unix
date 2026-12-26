@@ -67,7 +67,7 @@ lookfor: 0
    dac u.pid
    isz 9f+t
    dac 9f+t i
-   isz u.rq+8
+   isz u.rg+8
    dzm u.intflg
    jmp sysexit
 t = t+1
@@ -202,7 +202,7 @@ sww:
 
 rttyi:
    jms chkint1
-   lac d1
+   lac d1	"** written: d3 ttyin2
    jms getchar
       jmp 1f
    and o177
@@ -235,7 +235,7 @@ wttyo:
 1:
    lacq
    dac char
-   lac d2	"** written: d6 ttyout
+   lac d2	"** written: d6 ttyout2
    jms putchar
       skp
    jmp fallr
