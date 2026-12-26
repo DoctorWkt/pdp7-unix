@@ -10,7 +10,7 @@
    jms connect
    sys time
    llss 9
-   ecla lls 3
+   ecla llss 3
    tad o60
    alss 9
    dac snumb
@@ -36,10 +36,10 @@ snumb:
    jms gcard; <$;<%;6;<s;<e;<l;<e;<c;<t;<%;2;<k;<e;<n
       </;<d;<m;<p;<o;<f;<f;0
    jms gcard; <$;<%;6;<l;<i;<m;<i;<t;<s;<%;2;<3;<,;<,;<,
-      <9;<0;<0;<0;<0
+      <9;<0;<0;<0;0
    jms gcard; <$;<%;6;<d;<a;<t;<a;<%;4;<i;<*;<,
       <n;<c;<k;<s;<u;<m;<,
-	 <c;<o;<p;<y;0
+      <c;<o;<p;<y;0
    jmp floop1
 
 floop:
@@ -177,7 +177,7 @@ putcard: 0
    isz opt
    isz c1
    jmp 1b
-   law 0144
+   law 0114
    jms message; tbuf
    law tbuf
    dac opt
@@ -370,6 +370,7 @@ connect: 0
    and ilock
    sna
    jmp 1b
+
 "** 05-1-4.pdf page 8
    law 041
    dac echoch
