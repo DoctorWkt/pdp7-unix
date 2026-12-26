@@ -10,7 +10,7 @@
    tad dm4
    dac 017777 i
    sys chdir; dd
-   sys chdir; 1;0
+   sys chdir; 1:0
 1:
    lac 017777 i
    sad d4

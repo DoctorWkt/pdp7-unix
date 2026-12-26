@@ -308,8 +308,8 @@ goto:
    tad t1 i
    dac pc
    jmp fetch
+
 "** 06-5-12.pdf page 17
-   
 retrn:
    -2
    tad sp

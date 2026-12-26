@@ -80,7 +80,7 @@ dtrace: 0
    jms putc
    lac instr
    jms octal; -4
-   
+
    lac instr
    sad inslitr
    skp

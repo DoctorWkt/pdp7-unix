@@ -59,6 +59,7 @@ loop:
    jmp loop
 1:
    040;077012
+
 error:
    lac d1
    sys write; 1b+1; 1
